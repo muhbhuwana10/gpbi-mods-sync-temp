@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-26T08:01:39Z",
+  "generated_at": "2026-12-26T08:13:16Z",
   "files": [
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 FIRSTIAN.pnt",
+      "sha1": "28b83aa6bc389ad170f75355d118195d565321b9",
+      "size": 21110661,
+      "type": "optional_livery"
+    },
     {
       "path": "bikes/IDM2_Kalex/paints/IDM2 KACANGREBUS.pnt",
       "sha1": "19190d5096411f2c3ab4a05c566dbdd183507f15",
