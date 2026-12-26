@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-26T09:42:47Z",
+  "generated_at": "2026-12-26T10:05:14Z",
   "files": [
+    {
+      "path": "bikes/IDM2_Kalex/paints/ADRM Rennabteilung #44.pnt",
+      "sha1": "19639174d94cf49af4db69a81d7adccdfca5ea13",
+      "size": 43962589,
+      "type": "optional_livery"
+    },
     {
       "path": "bikes/IDM2_Kalex/paints/IDM2 BELLREINARD.pnt",
       "sha1": "18cd511fe777094ea05401a2d02b7fbe1cc71348",
