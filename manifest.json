@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:18:26Z",
+  "generated_at": "2026-12-26T09:42:47Z",
   "files": [
     {
       "path": "bikes/IDM2_Kalex/paints/IDM2 BELLREINARD.pnt",
@@ -17,6 +17,12 @@
       "path": "bikes/IDM2_Kalex/paints/IDM2 KACANGREBUS.pnt",
       "sha1": "19190d5096411f2c3ab4a05c566dbdd183507f15",
       "size": 20497602,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/ferozz.pnt",
+      "sha1": "c8791a87ca482c8dcc3f9b181e196e13d7b7baa4",
+      "size": 10954322,
       "type": "optional_livery"
     },
     {
