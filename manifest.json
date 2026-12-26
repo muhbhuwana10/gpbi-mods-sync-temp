@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-26T07:57:36Z",
+  "generated_at": "2026-12-26T08:01:39Z",
   "files": [
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 KACANGREBUS.pnt",
+      "sha1": "19190d5096411f2c3ab4a05c566dbdd183507f15",
+      "size": 20497602,
+      "type": "optional_livery"
+    },
     {
       "path": "competitions.json",
       "sha1": "7d28d92ee85ac1b124aca493956ae4d206c87f08",
